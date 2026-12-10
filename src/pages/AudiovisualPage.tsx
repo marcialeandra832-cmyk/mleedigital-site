@@ -121,6 +121,10 @@ export function AudiovisualPage() {
     { q: 'Preciso gravar alguma coisa?', a: 'Não. Você manda fotos do consultório, a sua logo (se tiver) e os serviços que quer destacar. O resto é comigo.' },
     { q: 'Isso está dentro das regras do meu conselho?', a: 'Os vídeos não mostram antes e depois, não simulam pacientes e não prometem resultado de tratamento. Cada conselho tem as suas regras de publicidade e elas mudam, por isso vale conferir com o seu antes de anunciar.' },
     { q: 'Qual a diferença entre reel e comercial?', a: 'O reel é um vídeo curto para o Instagram, com cenas da sua área. O comercial é uma produção maior, com roteiro de campanha, várias cenas e efeitos especiais, para lançamento, campanha ou anúncio.' },
+    { q: 'Qual o prazo de entrega?', a: 'Reels e GIFs avulsos ficam prontos em até 5 dias úteis depois que você aprova o roteiro. O comercial cinematográfico, em até 10 dias úteis. Nos planos mensais, os roteiros do mês são aprovados na primeira semana e os vídeos chegam no ritmo do plano: 1, 2 ou 3 por semana.' },
+    { q: 'Quantos ajustes estão incluídos?', a: 'Até 2 rodadas de ajuste por vídeo, como trocar um texto, a música ou uma cena. Ajustes além disso custam R$ 40 cada. Mudar a ideia inteira depois do roteiro aprovado conta como um vídeo novo.' },
+    { q: 'Os planos têm fidelidade?', a: 'Não. O plano é pago no início de cada mês e você pode cancelar quando quiser, avisando com 30 dias de antecedência.' },
+    { q: 'Como funciona o pagamento?', a: 'Nos serviços avulsos, 50% para começar e 50% na entrega. Nos planos mensais, o pagamento é feito no início de cada mês.' },
     { q: 'Posso usar os vídeos em anúncios?', a: 'Sim. Você recebe o arquivo final, no formato vertical do Instagram, para postar no feed, nos stories ou usar em anúncios.' },
     { q: 'Você também faz sites?', a: 'Sim, a criação de sites é outra linha da MLee Digital. Você pode ver os planos na página de sites profissionais.' },
   ];

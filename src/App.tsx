@@ -26,6 +26,7 @@ import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsOfUsePage } from './pages/TermsOfUsePage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { CidadePage } from './pages/CidadePage';
+import { AudiovisualPage } from './pages/AudiovisualPage';
 
 // As páginas de portfólio têm cabeçalho e rodapé próprios, mais enxutos,
 // para o link poder ser enviado sozinho a quem pede para ver os trabalhos.
@@ -57,6 +58,9 @@ export function App({ url }: { url?: string }) {
             <Route path="/sites-profissionais/" element={<SitesProfissionaisPage />} />
             <Route path="/landing-pages/" element={<Navigate to="/sites-profissionais/" replace />} />
             <Route path="/sistemas-web/" element={<ServiceDetailPage customSlug="sistemas-web" />} />
+
+            {/* Linha audiovisual (vídeos com IA), separada da linha de sites */}
+            <Route path="/audiovisual/" element={<AudiovisualPage />} />
 
             {/* Segment Pages (SEO Clusters) */}
             <Route path="/sites-para-clinicas/" element={<SegmentDetailPage customSlug="sites-para-clinicas" />} />

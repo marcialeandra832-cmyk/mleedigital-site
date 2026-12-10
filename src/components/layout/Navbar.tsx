@@ -13,6 +13,7 @@ const principais = [
 ];
 
 const mais = [
+  { label: 'Vídeos com IA', desc: 'Reels, GIFs e comerciais realistas', to: '/audiovisual/' },
   { label: 'Contato', desc: 'Fale comigo', to: '/contato/' },
   { label: 'São Paulo', desc: 'Sites para profissionais de SP', to: '/criacao-de-sites-em-sao-paulo/' },
   { label: 'Rio de Janeiro', desc: 'Sites para profissionais do RJ', to: '/criacao-de-sites-no-rio-de-janeiro/' },

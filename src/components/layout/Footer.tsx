@@ -7,6 +7,7 @@ const colunas = [
   { titulo: 'Site', links: [
     { label: 'Projetos', to: '/portfolio/' },
     { label: 'Preços', to: '/sites-profissionais/' },
+    { label: 'Vídeos com IA', to: '/audiovisual/' },
     { label: 'Sobre', to: '/sobre/' },
     { label: 'Blog', to: '/blog/' },
     { label: 'Contato', to: '/contato/' },

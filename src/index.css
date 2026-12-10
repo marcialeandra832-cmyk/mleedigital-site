@@ -104,3 +104,6 @@
   box-shadow: 0 0 0 1px rgba(205,210,212,.35) inset; }
 .moldura-grafite::after { content: ""; position: absolute; inset: 6% 4% -6% 4%; z-index: -2; border-radius: 2rem; background: rgba(17,24,25,.55); filter: blur(38px); transform: translateY(24px); }
 .moldura-grafite > a { box-shadow: 0 0 0 1px rgba(190,196,198,.7), 0 1px 0 1px rgba(255,255,255,.5); }
+
+/* Título que sobe de dentro da máscara (página de audiovisual) */
+@keyframes sobe { from { transform: translateY(105%); } to { transform: translateY(0); } }

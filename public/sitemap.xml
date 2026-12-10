@@ -28,6 +28,13 @@
     <priority>0.9</priority>
   </url>
 
+  <url>
+    <loc>https://www.mleedigital.com.br/audiovisual/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Segmentos / Nichos -->
   <url>
     <loc>https://www.mleedigital.com.br/sites-para-clinicas/</loc>

@@ -19,6 +19,7 @@ export type TrabalhoAudiovisual = {
 export const trabalhosAudiovisual: TrabalhoAudiovisual[] = [
   { id: 'reel-estetica', tipo: 'Reel realista', area: 'Estética', video: '/audiovisual/reel-estetica.mp4', capa: '/audiovisual/reel-estetica.jpg', comSom: true, formato: 'vertical' },
   { id: 'reel-dentistas', tipo: 'Reel realista', area: 'Odontologia', video: '/audiovisual/reel-dentistas.mp4', capa: '/audiovisual/reel-dentistas.jpg', comSom: true, formato: 'vertical' },
+  { id: 'comercial-cosmeticos', tipo: 'Comercial cinematográfico', area: 'Cosméticos', video: '/audiovisual/comercial-cosmeticos.mp4', capa: '/audiovisual/comercial-cosmeticos.jpg', comSom: true, formato: 'vertical' },
 ];
 
 // GIFs: aparecem na seção "GIFs e animações"

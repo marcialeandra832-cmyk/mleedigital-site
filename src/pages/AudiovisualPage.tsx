@@ -270,9 +270,9 @@ export function AudiovisualPage() {
             <p className="lg:col-span-5 text-[17px] text-[#F4EFE8]/65 leading-relaxed">Toque em "Som" para ouvir. Cada vídeo é feito para a área e o estilo de quem contrata.</p>
           </div>
 
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-14 max-w-4xl mx-auto">
+          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-14">
             {trabalhosAudiovisual.map((t, i) => (
-              <Reveal key={t.id} atraso={i * 100} className={`max-w-[380px] w-full mx-auto ${i % 2 === 1 ? 'sm:mt-24' : ''}`}>
+              <Reveal key={t.id} atraso={i * 100} className={`max-w-[360px] w-full mx-auto ${i % 3 === 1 ? 'lg:mt-24' : ''}`}>
                 <VideoVertical trabalho={t} />
                 <p className="mt-6 flex items-baseline gap-3 text-[12px] uppercase tracking-[0.2em] text-[#CC8A80]">
                   <span className="tabular-nums tracking-normal">{String(i + 1).padStart(2, '0')}</span>{t.area}

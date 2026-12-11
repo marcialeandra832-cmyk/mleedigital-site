@@ -48,7 +48,11 @@ export function Navbar() {
     document.addEventListener('mousedown', fora);
     return () => document.removeEventListener('mousedown', fora);
   }, []);
-  useEffect(() => { document.body.style.overflow = aberto ? 'hidden' : ''; }, [aberto]);
+  // Trava a rolagem só enquanto o menu está aberto e sempre destrava ao fechar ou trocar de página
+  useEffect(() => {
+    document.body.style.overflow = aberto ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [aberto]);
 
   // Na página inicial, antes de rolar, o menu fica transparente sobre o topo escuro
   const sobreTopo = pathname === '/' && !rolou && !aberto;
@@ -57,7 +61,7 @@ export function Navbar() {
     `relative py-1 transition-colors ${sobreTopo ? 'hover:text-[#F4EFE8]' : 'hover:text-[#111819]'} ${isActive ? `${sobreTopo ? 'text-[#F4EFE8]' : 'text-[#111819]'} after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-px after:bg-[#CC8A80]` : (sobreTopo ? 'text-[#F4EFE8]/70' : 'text-[#4A5153]')}`;
 
   return (
-    <header className={`sticky top-0 z-50 transition-all duration-300 ${sobreTopo ? 'bg-transparent border-b border-[#F4EFE8]/10' : rolou ? 'bg-[#F4EFE8]/92 backdrop-blur-md border-b border-[#DCD2C6]' : 'bg-[#F4EFE8] border-b border-transparent'}`}>
+    <header className={`sticky top-0 z-50 transition-all duration-300 ${aberto ? 'bg-[#F4EFE8] border-b border-[#DCD2C6]' : sobreTopo ? 'bg-transparent border-b border-[#F4EFE8]/10' : rolou ? 'bg-[#F4EFE8]/92 backdrop-blur-md border-b border-[#DCD2C6]' : 'bg-[#F4EFE8] border-b border-transparent'}`}>
       <div className="max-w-7xl mx-auto px-5 sm:px-8 h-[76px] flex items-center justify-between gap-6">
         <Link to="/" aria-label="MLee Digital, página inicial" className="shrink-0">
           <Logo tamanho={34} claro={sobreTopo} />

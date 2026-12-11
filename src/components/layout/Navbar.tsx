@@ -6,6 +6,7 @@ import { getWhatsAppLink } from '../../data/constants';
 
 const principais = [
   { label: 'Projetos', to: '/portfolio/' },
+  { label: 'Vídeos com IA', to: '/audiovisual/' },
   { label: 'Como funciona', to: '/#como-funciona' },
   { label: 'Preços', to: '/sites-profissionais/' },
   { label: 'Sobre', to: '/sobre/' },
@@ -13,7 +14,6 @@ const principais = [
 ];
 
 const mais = [
-  { label: 'Vídeos com IA', desc: 'Reels, GIFs e comerciais realistas', to: '/audiovisual/' },
   { label: 'Contato', desc: 'Fale comigo', to: '/contato/' },
   { label: 'São Paulo', desc: 'Sites para profissionais de SP', to: '/criacao-de-sites-em-sao-paulo/' },
   { label: 'Rio de Janeiro', desc: 'Sites para profissionais do RJ', to: '/criacao-de-sites-no-rio-de-janeiro/' },
@@ -67,7 +67,7 @@ export function Navbar() {
           <Logo tamanho={34} claro={sobreTopo} />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-8 text-[15px]" aria-label="Principal">
+        <nav className="hidden lg:flex items-center gap-5 xl:gap-8 text-[15px] whitespace-nowrap" aria-label="Principal">
           {principais.map((l) =>
             l.to.startsWith('/#') ? (
               <a key={l.label} href={l.to} className={`py-1 transition-colors ${corLink}`}>{l.label}</a>
@@ -119,7 +119,7 @@ export function Navbar() {
             href={getWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className={`hidden sm:inline-flex items-center rounded-full text-[14px] px-5 py-2.5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${sobreTopo ? 'bg-[#F4EFE8] text-[#111819] hover:bg-white focus-visible:outline-[#F4EFE8]' : 'bg-[#111819] text-[#F4EFE8] hover:bg-[#0A0F10] focus-visible:outline-[#111819]'}`}
+            className={`hidden sm:inline-flex items-center whitespace-nowrap rounded-full text-[14px] px-5 py-2.5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${sobreTopo ? 'bg-[#F4EFE8] text-[#111819] hover:bg-white focus-visible:outline-[#F4EFE8]' : 'bg-[#111819] text-[#F4EFE8] hover:bg-[#0A0F10] focus-visible:outline-[#111819]'}`}
           >
             Falar no WhatsApp
           </a>
@@ -138,7 +138,7 @@ export function Navbar() {
       {aberto && (
         <div className="lg:hidden fixed inset-x-0 top-[76px] bottom-0 bg-[#F4EFE8] overflow-y-auto px-6 pt-6 pb-10">
           <ul className="border-t border-[#DCD2C6]">
-            {[principais[0], { label: 'Vídeos com IA', to: '/audiovisual/' }, ...principais.slice(1)].map((l) => (
+            {principais.map((l) => (
               <li key={l.label} className="border-b border-[#DCD2C6]">
                 {l.to.startsWith('/#') ? (
                   <a href={l.to} onClick={() => setAberto(false)} className="block py-4 font-serif text-3xl text-[#111819]">{l.label}</a>
@@ -149,7 +149,7 @@ export function Navbar() {
             ))}
           </ul>
           <div className="grid grid-cols-2 gap-x-6 gap-y-3 mt-8 text-[15px]">
-            {mais.filter((m) => m.to !== '/audiovisual/').map((m) => (
+            {mais.map((m) => (
               <Link key={m.to} to={m.to} className="text-[#4A5153]">{m.label}</Link>
             ))}
           </div>

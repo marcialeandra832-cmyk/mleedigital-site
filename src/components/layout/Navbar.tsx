@@ -138,7 +138,7 @@ export function Navbar() {
       {aberto && (
         <div className="lg:hidden fixed inset-x-0 top-[76px] bottom-0 bg-[#F4EFE8] overflow-y-auto px-6 pt-6 pb-10">
           <ul className="border-t border-[#DCD2C6]">
-            {principais.map((l) => (
+            {[principais[0], { label: 'Vídeos com IA', to: '/audiovisual/' }, ...principais.slice(1)].map((l) => (
               <li key={l.label} className="border-b border-[#DCD2C6]">
                 {l.to.startsWith('/#') ? (
                   <a href={l.to} onClick={() => setAberto(false)} className="block py-4 font-serif text-3xl text-[#111819]">{l.label}</a>
@@ -149,7 +149,7 @@ export function Navbar() {
             ))}
           </ul>
           <div className="grid grid-cols-2 gap-x-6 gap-y-3 mt-8 text-[15px]">
-            {mais.map((m) => (
+            {mais.filter((m) => m.to !== '/audiovisual/').map((m) => (
               <Link key={m.to} to={m.to} className="text-[#4A5153]">{m.label}</Link>
             ))}
           </div>

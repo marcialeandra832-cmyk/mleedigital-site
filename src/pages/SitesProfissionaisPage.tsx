@@ -169,7 +169,7 @@ export function SitesProfissionaisPage() {
           </div>
 
           <div className="mt-10 flex flex-wrap gap-2">
-            {([['ALL', `Todos (${projectsData.length})`], ['SITE ESSENCIAL', 'Essencial'], ['SITE PROFISSIONAL', 'Profissional']] as const).map(([id, rotulo]) => (
+            {([['ALL', `Todos (${sitesData.length})`], ['SITE ESSENCIAL', 'Essencial'], ['SITE PROFISSIONAL', 'Profissional']] as const).map(([id, rotulo]) => (
               <button
                   key={id}
                   type="button"

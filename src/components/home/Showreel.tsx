@@ -8,8 +8,10 @@ gsap.registerPlugin(ScrollTrigger);
 // coloque os arquivos na pasta com o mesmo padrão de nome e acrescente um item aqui.
 const clientes = [
   { id: 'soray', nome: 'Dra. Soray Abbud, estética avançada' },
+  { id: 'now', nome: 'NOW Travel Experience, expedições em grupo' },
   { id: 'maria', nome: 'Dra. Maria Junqueira, biomedicina estética' },
   { id: 'dani', nome: 'Dra. Danielle Carvão, odontologia' },
+  { id: 'one', nome: 'One Viagens Corporate, viagens corporativas' },
   { id: 'viviane', nome: 'Dra. Viviane Mengatto, estética avançada' },
 ];
 const DURACAO = 12000;

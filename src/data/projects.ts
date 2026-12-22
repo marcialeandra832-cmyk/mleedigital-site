@@ -7,6 +7,10 @@ import { casoDanielle } from './casos/danielle';
 import { casoNicole } from './casos/nicole';
 import { casoMatriz } from './casos/matriz';
 import { casoResenha } from './casos/resenha';
+import { casoNow } from './casos/now';
+import { casoOne } from './casos/one';
+import nowCapa from '../assets/clientes/now-travel-experience.webp';
+import oneCapa from '../assets/clientes/one-viagens.webp';
 import vanguardaMockup from '../assets/modelos/figueiredo-advocacia.webp';
 import draMariaJunqueiraMockup from '../assets/clientes/maria-junqueira.webp';
 import draDanielleCarvaoMockup from '../assets/clientes/danielle-carvao.webp';
@@ -18,6 +22,57 @@ import carlaFigmamMockup from '../assets/images/carla_figmam_preview_17868126786
 
 export const projectsData: Project[] = [
   // PROJETOS REALIZADOS — CLIENTES REAIS
+  {
+    id: "now-travel-experience",
+    slug: "now-travel-experience",
+    client: "NOW Travel Experience",
+    category: "Turismo e expedições em grupo",
+    planType: "SITE PROFISSIONAL",
+    projectType: "real",
+    badge: "PROJETO REALIZADO • CLIENTE REAL",
+    tagline: "Expedições em pequenos grupos, cada uma com a sua página, roteiro dia a dia e conversa direta no WhatsApp.",
+    objective: "Site completo para agência de expedições em pequenos grupos.",
+    challenge: "Responder às dúvidas de quem vai viajar em grupo antes da primeira mensagem.",
+    solution: "Uma página por expedição, com roteiro, hospedagem, itens incluídos, valor e WhatsApp.",
+    structure: [
+      "Página inicial com as próximas saídas e globo interativo",
+      "Uma página para cada expedição",
+      "Viagens sob medida, história, parcerias e contato"
+    ],
+    style: "Azul profundo, areia e dourado, com fotos dos destinos e dos grupos.",
+    results: "Site no ar no domínio próprio.",
+    img: nowCapa,
+    demo: "https://www.nowtravelexperience.com/",
+    technologies: ["Site completo", "Páginas de expedição", "WhatsApp direto", "Domínio próprio"],
+    featured: true,
+    caso: casoNow
+  },
+  {
+    id: "one-viagens-corporate",
+    slug: "one-viagens-corporate",
+    client: "One Viagens Corporate",
+    category: "Viagens e eventos corporativos",
+    planType: "SITE ESSENCIAL",
+    projectType: "real",
+    badge: "PROJETO REALIZADO • CLIENTE REAL",
+    tagline: "Viagens e eventos para empresas, com serviços, clientes atendidos e pedido de cotação pelo WhatsApp.",
+    objective: "Site institucional de página única para agência de viagens corporativas do Rio de Janeiro.",
+    challenge: "Transformar uma apresentação em PDF em um site fácil de avaliar.",
+    solution: "Página única com serviços, clientes, fundador, lazer e formulário que chega no WhatsApp.",
+    structure: [
+      "Serviços corporativos com pedido de cotação",
+      "Clientes atendidos e parceiros",
+      "Viagens de lazer",
+      "Contato com formulário"
+    ],
+    style: "Grafite e azul, com amarelo suave nos detalhes.",
+    results: "Site no ar no domínio próprio.",
+    img: oneCapa,
+    demo: "https://oneviagenscorporate.com/",
+    technologies: ["Página única", "Formulário no WhatsApp", "Domínio próprio"],
+    featured: true,
+    caso: casoOne
+  },
   {
     id: "dra-soraya-abbud",
     slug: "dra-soraya-abbud",

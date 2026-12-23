@@ -11,8 +11,128 @@ import blogIaIndicacao from '../assets/images/blog-ia-indicacao.webp';
 import blogAvaliacoesGoogle from '../assets/images/blog-avaliacoes-google.webp';
 import blogIaRegraCfm from '../assets/images/blog-ia-regra-cfm.webp';
 import blogSiteAdvogadaOab from '../assets/images/blog-site-advogada-oab.webp';
+import blogInstagramRotuloIa from '../assets/images/blog-instagram-rotulo-ia.webp';
+import blogGoogleDezembro from '../assets/images/blog-google-dezembro-2026.webp';
 
 export const blogPostsData: BlogPost[] = [
+  {
+    id: "instagram-rotulo-ia-o-que-muda",
+    slug: "instagram-rotulo-ia-o-que-muda",
+    title: "Instagram limita o alcance de fotos feitas com IA sem aviso: o que muda no seu perfil",
+    excerpt: "Desde 2 de dezembro, imagem realista feita com IA e publicada sem identificação deixa de ser recomendada. Veja o que precisa de aviso e como não perder alcance.",
+    coverImage: blogInstagramRotuloIa,
+    category: "Tecnologia",
+    author: {
+      name: AUTHOR_NAME,
+      role: AUTHOR_ROLE,
+      avatar: AUTHOR_IMG
+    },
+    publishedAt: "22 de Dezembro de 2026",
+    readTime: "4 min de leitura",
+    content: ["Se você usa inteligência artificial para criar as fotos dos seus posts, esta notícia é para você. Em 2 de dezembro, a Meta mudou as regras do Instagram e do Facebook para esse tipo de imagem.", "Usar IA continua permitido. O que mudou foi o preço de não avisar: o post deixa de ser mostrado para quem ainda não te segue.", "Para quem depende do Instagram para ser descoberta por novos clientes, isso pesa. A boa notícia é que resolver leva poucos segundos."],
+    sections: [
+      {
+        heading: "O que mudou",
+        body: "A Meta já pedia que vídeos e áudios realistas feitos com IA fossem identificados. Agora o pedido vale também para imagens com aparência de fotografia.",
+        extra: ["Sem o aviso, o post fica fora das recomendações, que são os espaços onde o Instagram apresenta o seu conteúdo a pessoas novas: a aba Explorar, os Reels sugeridos e as sugestões no feed. Quem já te segue continua vendo.", "Se isso acontecer com frequência, a perda pode atingir o perfil inteiro, e não só aquele post."]
+      },
+      {
+        heading: "O que precisa de aviso e o que não precisa",
+        body: "O critério é uma pergunta simples: alguém poderia achar que isso é um registro real? Se sim, avise.",
+        list: ["Precisa: foto de pessoa, ambiente ou produto criada por IA que pareça uma fotografia de verdade.", "Precisa: vídeo com cena ou pessoa realista gerada por IA.", "Precisa: áudio com voz artificial que pareça humana.", "Não precisa: desenho, animação e arte claramente estilizada.", "Não precisa: pequenos ajustes feitos com ferramentas de IA."],
+        depois: ["Um detalhe importante: mesmo uma foto real pode receber a identificação se passar por um aplicativo que usa IA para apagar um objeto ou mudar um elemento."]
+      },
+      {
+        heading: "O aviso derruba o alcance?",
+        body: "Segundo a Meta, não. O aviso informa a origem da imagem e não funciona como punição. O que limita o alcance é deixar de avisar quando a regra pede.",
+        extra: ["Se o Instagram encontrar um post sem identificação, você recebe uma notificação. A partir dela há dois caminhos: declarar o uso de IA ou pedir uma revisão, caso a plataforma tenha errado. A própria Meta reconhece que a detecção não pega tudo."]
+      },
+      {
+        heading: "O que fazer agora",
+        body: "Cinco cuidados que resolvem a questão no dia a dia:",
+        list: ["Ao publicar imagem ou vídeo realista feito com IA, ative a opção de declarar o uso de IA antes de compartilhar.", "Reveja os posts recentes, principalmente os que ainda trazem gente nova para o perfil.", "Se outra pessoa cria as suas artes, pergunte quais imagens foram feitas com IA.", "Fique de olho nas notificações do Instagram e responda quando houver um alerta.", "Use fotos reais suas, da sua equipe e do seu espaço sempre que puder. Quem vai te contratar quer ver quem é você."],
+        depois: ["Na área da saúde e da estética, o cuidado precisa ser maior. Uma imagem de IA que pareça resultado de tratamento pode enganar o paciente, e o aviso do Instagram não substitui as regras de publicidade do seu conselho."]
+      },
+      {
+        heading: "O que essa mudança mostra",
+        body: "As regras do Instagram são do Instagram. Elas mudam em um dia comum, e todo mundo que está lá precisa se adaptar.",
+        extra: ["Isso não é motivo para sair da rede, que continua ótima para ser vista. Mas ajuda a lembrar o que fica de pé quando uma regra muda: o seu nome no Google, as avaliações dos seus clientes e as páginas onde você explica o seu trabalho do seu jeito."]
+      },
+      {
+        heading: "Para fechar",
+        body: "IA é uma ferramenta de criação como tantas outras. Usada com transparência, ela não prejudica o seu perfil.",
+        extra: ["Avise quando a imagem for artificial, capriche nas fotos reais e siga publicando. Confiança também se constrói nesses detalhes."]
+      }
+    ],
+    sources: [
+      { label: "Meta: política de identificação de conteúdo feito com IA, atualizada em 2 de dezembro de 2026 (em inglês)", url: "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/" },
+      { label: "Olhar Digital: Instagram muda regras e limita alcance de conteúdo realista feito com IA", url: "https://olhardigital.com.br/2026/12/02/internet-e-redes-sociais/instagram-muda-regras-e-limita-alcance-de-conteudo-realista-feito-com-ia" },
+      { label: "Exame: como identificar o rótulo \"feito com IA\" no Instagram", url: "https://exame.com/inteligencia-artificial/como-identificar-o-rotulo-feito-com-ia-no-instagram-e-como-tira-lo-do-seu-post" }
+    ],
+    tags: ["Instagram", "Inteligência artificial", "Alcance no Instagram", "Regras da Meta"],
+    relatedSlugs: ["google-atualizacao-dezembro-2026", "site-ou-instagram-qual-sua-empresa-precisa"],
+    ctaType: "whatsapp",
+    ctaTitle: "O seu trabalho explicado do seu jeito",
+    ctaText: "Eu crio o seu site com as suas fotos, os seus serviços e o contato a um toque, para quem te descobre nas redes e quer saber mais.",
+    ctaButtonText: "Falar com a Márcia no WhatsApp"
+  },
+  {
+    id: "google-atualizacao-dezembro-2026",
+    slug: "google-atualizacao-dezembro-2026",
+    title: "O Google mudou a busca em dezembro: o que isso significa para quem quer ser encontrada",
+    excerpt: "A atualização terminou em 18 de dezembro e melhora a resposta a perguntas longas. No Brasil, os anúncios também chegaram às respostas de IA. Veja o que fazer.",
+    coverImage: blogGoogleDezembro,
+    category: "Sites e Google",
+    author: {
+      name: AUTHOR_NAME,
+      role: AUTHOR_ROLE,
+      avatar: AUTHOR_IMG
+    },
+    publishedAt: "22 de Dezembro de 2026",
+    readTime: "5 min de leitura",
+    content: ["Dezembro foi um mês agitado para quem depende do Google. Duas mudanças chegaram quase juntas e mexem com a forma como as pessoas encontram um profissional.", "A primeira é uma atualização geral da busca, que começou no dia 2 e terminou no dia 18. A segunda é a expansão dos anúncios dentro das respostas de inteligência artificial aqui no Brasil.", "Veja o que cada uma significa na prática e o que vale fazer no começo de 2027."],
+    sections: [
+      {
+        heading: "A atualização de dezembro",
+        body: "Algumas vezes por ano o Google revisa os critérios que decidem quais páginas aparecem primeiro. Esta foi a quarta grande revisão de 2026 e vale para todos os países e idiomas.",
+        extra: ["O Google informou dois focos. Um é entender melhor as perguntas longas e detalhadas. O outro é ajustar os resultados personalizados, para quem deixa essa opção ligada.", "O primeiro ponto é o que mais interessa a você. Muita gente trocou \"arquiteta BH\" por \"arquiteta em Belo Horizonte que faça reforma de apartamento pequeno\". Para aparecer numa busca assim, o seu site precisa ter essa resposta escrita em algum lugar."]
+      },
+      {
+        heading: "Anúncios dentro das respostas de IA",
+        body: "Em 16 de dezembro, o Google anunciou que os anúncios nas respostas de IA estão sendo ampliados para os usuários do Brasil e do México. Por aqui, uma parte do público já via esses anúncios desde novembro.",
+        extra: ["Eles aparecem nos resumos de IA, no topo da página, e no Modo IA, aquele em formato de conversa. Vêm marcados como \"Patrocinado\".", "O ChatGPT foi pelo mesmo caminho: exibe anúncios no Brasil desde agosto e, em dezembro, começou a testar um formato em que a pessoa conversa com o assistente de uma marca.", "Ou seja, parte do espaço nas respostas agora é paga. Isso torna ainda mais valioso ser citada na resposta em si, pelo conteúdo que você tem."]
+      },
+      {
+        heading: "O que o Google recomenda",
+        body: "O Google mantém um guia oficial sobre como aparecer nas respostas de IA. As orientações são mais simples do que muita gente vende por aí:",
+        list: ["Conteúdo próprio, com a sua experiência e o seu ponto de vista, em vez de repetir o que já existe.", "Textos organizados, com títulos claros e escritos para pessoas.", "Imagens e vídeos de qualidade, ligados ao assunto da página.", "Informações corretas e atualizadas.", "Perfil da Empresa no Google completo e em dia."],
+        depois: ["O guia também diz o que você pode ignorar: arquivos especiais para IA, textos escritos só para agradar robôs e menções artificiais em outros sites. Se alguém oferecer isso como segredo para aparecer na busca do Google, desconfie."]
+      },
+      {
+        heading: "O que fazer nas próximas semanas",
+        body: "Se as visitas do seu site mudaram em dezembro, não saia refazendo tudo. Siga esta ordem:",
+        list: ["Espere pelo menos uma semana depois do dia 18 antes de comparar os números. É a orientação do Google, e o fim do ano já altera o movimento de muitos negócios.", "Abra o Search Console, a ferramenta gratuita do Google, e veja quais páginas subiram ou caíram.", "Anote as cinco perguntas que você mais ouve no primeiro contato e confira se o seu site responde a cada uma.", "Crie uma página para cada serviço principal: o que é, para quem é, como funciona e onde você atende.", "Atualize o Perfil da Empresa com horário de férias, fotos recentes e serviços."],
+        depois: ["E já fica o aviso: o Google anunciou outra atualização para janeiro, ainda sem dia marcado."]
+      },
+      {
+        heading: "Para fechar",
+        body: "A busca muda várias vezes por ano, mas a direção tem sido a mesma: ganha espaço quem explica bem o que faz.",
+        extra: ["Um site claro, com as suas palavras e as respostas que o seu cliente procura, atravessa essas mudanças com muito mais tranquilidade. É um trabalho que você faz uma vez, mantém em dia e continua sendo seu."]
+      }
+    ],
+    sources: [
+      { label: "Google: histórico de atualizações da busca (em inglês)", url: "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history" },
+      { label: "Google: guia oficial para aparecer nas respostas de IA", url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
+      { label: "PPC Land: detalhes da atualização de dezembro de 2026 (em inglês)", url: "https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/" },
+      { label: "Meio & Mensagem: Google amplia anúncios na busca com IA no Brasil", url: "https://www.meioemensagem.com.br/midia/google-amplia-anuncios-na-busca-com-ia-no-brasil" }
+    ],
+    tags: ["Google", "Busca com IA", "Atualização do Google", "SEO"],
+    relatedSlugs: ["seu-paciente-ja-pergunta-para-a-ia", "como-aparecer-no-google-com-pequena-empresa"],
+    ctaType: "whatsapp",
+    ctaTitle: "Seu site responde o que o cliente pergunta?",
+    ctaText: "Eu crio o seu site com uma página para cada serviço, textos claros e tudo o que o Google precisa para entender o que você faz e onde atende.",
+    ctaButtonText: "Falar com a Márcia no WhatsApp"
+  },
   {
     id: "nova-regra-cfm-inteligencia-artificial",
     slug: "nova-regra-cfm-inteligencia-artificial",

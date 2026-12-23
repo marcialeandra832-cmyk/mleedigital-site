@@ -172,9 +172,21 @@
   <!-- Blog -->
   <url>
     <loc>https://www.mleedigital.com.br/blog/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mleedigital.com.br/blog/instagram-rotulo-ia-o-que-muda/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.mleedigital.com.br/blog/google-atualizacao-dezembro-2026/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://www.mleedigital.com.br/blog/nova-regra-cfm-inteligencia-artificial/</loc>

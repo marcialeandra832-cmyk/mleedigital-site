@@ -16,6 +16,15 @@ import { CTASection } from '../components/common/CTASection';
 import { blogPostsData } from '../data/blog';
 import { getWhatsAppLink } from '../data/constants';
 
+const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+
+// "22 de Dezembro de 2026" -> "2026-12-22"
+function dataIso(texto: string) {
+  const [dia, mes, ano] = texto.toLowerCase().split(' de ');
+  const numeroMes = MESES.indexOf(mes) + 1;
+  return `${ano}-${String(numeroMes).padStart(2, '0')}-${dia.padStart(2, '0')}`;
+}
+
 export function BlogPostPage() {
   const { slug } = useParams<{ slug: string }>();
   const post = blogPostsData.find(p => p.slug === slug);
@@ -51,7 +60,7 @@ export function BlogPostPage() {
         "url": "https://i.ibb.co/RkWvc5JV/Chat-GPT-Image-15-12-2025-11-43-25.png"
       }
     },
-    "datePublished": "2026-08-01",
+    "datePublished": dataIso(post.publishedAt),
     "description": post.excerpt
   };
 
@@ -63,7 +72,7 @@ export function BlogPostPage() {
         canonicalPath={`/blog/${post.slug}/`}
         ogType="article"
         ogImage={post.coverImage}
-        publishedTime="2026-08-01"
+        publishedTime={dataIso(post.publishedAt)}
         author={post.author.name}
         schemaJson={articleSchema}
       />

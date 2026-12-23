@@ -192,7 +192,8 @@ export function SitesProfissionaisPage() {
                 </p>
                 <h3 className="mt-2 font-serif text-[28px] leading-tight">{project.client}</h3>
                 <p className="mt-2 text-[15px] text-[#4A5153] leading-relaxed line-clamp-2">{project.tagline}</p>
-                <p className="mt-3 text-[13px] text-[#4A5153]">{project.planType === 'SITE PROFISSIONAL' ? 'Plano Profissional · R$ 1.397' : 'Plano Essencial · R$ 997'}</p>
+                {/* NOW: site maior que o plano, por isso sem preço ao lado */}
+                {project.slug !== 'now-travel-experience' && <p className="mt-3 text-[13px] text-[#4A5153]">{project.planType === 'SITE PROFISSIONAL' ? 'Plano Profissional · R$ 1.397' : 'Plano Essencial · R$ 997'}</p>}
                 <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 text-[15px]">
                   <a href={getWhatsAppLink(`Olá Márcia! Gostei muito do modelo de referência "${project.client}" e gostaria de criar o meu site baseado nessa estrutura.`)} target="_blank" rel="noopener noreferrer" className="group link-ponto text-[#111819]">Quero esse com o meu nome <Ponto /></a>
                   <Link to={`/portfolio/${project.slug}/`} className="text-[#4A5153] hover:text-[#111819]">Ver estudo</Link>
